@@ -14,10 +14,10 @@ White Label keeps rendering close to the web platform instead of introducing a p
 
 Use it independently or compose it with the rest of White Label:
 
-- [`white-label-model`](https://github.com/bshack/white-label-model) provides observable state that View can render.
-- [`white-label-mediator`](https://github.com/bshack/white-label-mediator) carries application events without becoming part of View.
-- [`white-label-router`](https://github.com/bshack/white-label-router) can start and destroy view lifecycles as navigation changes.
-- [`generator-white-label`](https://github.com/bshack/white-label) demonstrates the complete composition.
+- [`white-label-model`](https://github.com/Shackelford-Creative/white-label-model) provides observable state that View can render.
+- [`white-label-mediator`](https://github.com/Shackelford-Creative/white-label-mediator) carries application events without becoming part of View.
+- [`white-label-router`](https://github.com/Shackelford-Creative/white-label-router) can start and destroy view lifecycles as navigation changes.
+- [`generator-white-label`](https://github.com/Shackelford-Creative/white-label) demonstrates the complete composition.
 
 The package has no runtime dependency on the other White Label packages. It does not bundle React, Preact, a CSS framework, sanitizer, state library, component framework, or third-party template engine.
 
@@ -294,7 +294,7 @@ Model binding is one-way: model changes trigger rendering; form input is not aut
 
 Observable models use the native EventTarget contract and provide both `addEventListener()` and `removeEventListener()` so View can subscribe to and release `change`. `setModel(nextModel)` moves the binding and renders immediately.
 
-Set `batchUpdates: true` in Browser View to coalesce model-driven renders into one `requestAnimationFrame`. Manual `render()` remains synchronous. Server View always renders model changes synchronously, once per `change` event; to render once after several writes, coalesce them in the model (see [Coalescing several updates](https://github.com/bshack/white-label-model#coalescing-several-updates) in the Model README).
+Set `batchUpdates: true` in Browser View to coalesce model-driven renders into one `requestAnimationFrame`. Manual `render()` remains synchronous. Server View always renders model changes synchronously, once per `change` event; to render once after several writes, coalesce them in the model (see [Coalescing several updates](https://github.com/Shackelford-Creative/white-label-model#coalescing-several-updates) in the Model README).
 
 ## Child ownership
 

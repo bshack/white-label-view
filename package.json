@@ -22,7 +22,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bshack/white-label-view.git"
+    "url": "git+https://github.com/Shackelford-Creative/white-label-view.git"
   },
   "keywords": [
     "javascript",
@@ -48,10 +48,13 @@
     "server-side",
     "universal"
   ],
-  "author": "bshack",
+  "author": {
+    "name": "Shackelford Creative, LLC",
+    "url": "https://github.com/Shackelford-Creative"
+  },
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/bshack/white-label-view/issues"
+    "url": "https://github.com/Shackelford-Creative/white-label-view/issues"
   },
   "homepage": "https://whitelabeljs.org/docs/view/",
   "scripts": {
