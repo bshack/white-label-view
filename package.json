@@ -1,6 +1,6 @@
 {
   "name": "white-label-view",
-  "version": "8.0.0",
+  "version": "8.0.1",
   "description": "Framework-independent TypeScript rendering and lifecycle for progressive enhancement, existing server-rendered DOM, SSR, serverless functions, and tagged HTML templates.",
   "sideEffects": false,
   "main": "dist/index.js",
@@ -126,5 +126,9 @@
       "require": "./dist/html.js",
       "default": "./dist/html.js"
     }
+  },
+  "overrides": {
+    "glob": "14.0.7",
+    "minimatch": "11.0.10"
   }
 }
